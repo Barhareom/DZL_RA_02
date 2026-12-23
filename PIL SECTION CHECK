@@ -1,0 +1,24 @@
+PIL Section Check
+Om Barhare | DocZelo Regulatory Affairs Internship, Task 02
+Fictional training sample. Not for patient use.
+Sample PIL: Painex (Paracetamol 500 mg Tablets)
+1. What the medicine is used for
+For short-term relief of mild to moderate pain and fever.
+Warnings: Contains paracetamol. Do not take with other paracetamol-containing medicines. Ask a
+doctor before use if you have liver or kidney disease.
+2. How to take it
+Adults: 1 to 2 tablets every 4 to 6 hours when needed. Do not take more than 8 tablets (4 g) in 24
+hours.
+3. Side effects
+Rarely: skin rash, allergic reaction or blood disorders. Tell a doctor if any side effect occurs.
+4. Storage instructions
+Store below 30°C, protected from moisture. Keep out of the sight and reach of children.
+
+Section check
+Order       Key section                         Present?      Logical position?
+1           What the medicine is used for         Yes               Yes
+2           How to take it                        Yes               Yes
+3           Side effects                          Yes               Yes
+4           Storage instructions                  Yes               Yes
+
+Result: All four key sections are present and in logical order.
