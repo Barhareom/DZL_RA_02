@@ -1,0 +1,37 @@
+Reference vs Draft Comparison
+Om Barhare | DocZelo Regulatory Affairs Internship, Task 02
+Fictional training sample. Not for patient use.
+
+Reference Product Summary
+Item                         Text
+Product           Painex (Paracetamol 500 mg Tablets)
+Dose              1 to 2 tablets every 4 to 6 hours
+Daily             maximum 8 tablets (4 g) in 24 hours
+Warning           Contains paracetamol. Do not take with other paracetamol-containing
+medicines.        Ask a doctor before use if you have liver or kidney disease.
+Storage           Store below 30°C, protected from moisture.
+
+Sample Draft Leaflet
+Item                      Text
+Product            Painex (Paracetamol Tablets)
+Dose               1 to 2 tablets every 2 to 3 hours
+Daily              maximum 12 tablets (6 g) in 24 hours
+Warning            Ask a doctor before use if you have liver or kidney disease.
+Storage            Store below 40°C, protected from moisture.
+
+Errors identified (5)
+
+No.                   Error in draft                Correct text (reference)                 Risk
+
+1                     Strength 500 mg missing       Paracetamol 500 mg Tablets        Wrong product or dose
+
+2                     Interval:every 2 to 3 hours   Every 4 to 6 hours                      Overdose
+
+3                     Maximum: 12 tablets (6 g)      8 tablets (4 g)                   Serious liver damage
+
+4                     Warning about other           Do not take with paracetamol      Accidental overdose 
+                      paracetamol medicines         - containing medicines.
+                      omitted.                                                                                                                           
+
+5                     Storage below 40°C              Below 30°C                        Loss of product
+                                                                                           quality     
